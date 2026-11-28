@@ -93,7 +93,7 @@ TYPOS = {
     "overcasted": "overcast", "chanel": "channel", "wit": "with", "surprisedly": "surprisingly",
     "mansfild": "Mansfield", "frend": "friend", "descent": "decent", "ley": "lay", "wing": "wind",
     "swimmed": "swam", "dickenson": "Dickinson", "hat": "had",
-    "arraive": "arrive", "sailfrom": "sail from", "motorbotes": "motorboats", "bouys": "buoys",
+    "arraive": "arrive", "sailfrom": "sail from", "motorbotes": "motorboats", "bouys": "buoys", "lght": "light", "litte": "little", "grt": "got",
 }
 TYPO_PHRASES = [
     (r"\bTaking([,.])", r"Tacking\1"), (r"\bdevil cove\b", "Devil's Cove"), (r"\bred ?fish island\b", "Redfish Island"),

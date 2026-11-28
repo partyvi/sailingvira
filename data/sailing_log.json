@@ -2487,5 +2487,29 @@
   "weather": "Morning sailing, started with light wind near Kemah, about 10AM, then calmed to zero, about an hour drifting, then get to stable 8-11kn. Sunny, flat water.",
   "sail": "Morning sailing, started with light wind near Kemah, about 10AM, then calmed to zero, about an hour drifting, then had several hours of fun sailing at flat water. Nice relaxing, than fun sailing. Learned how to use Radar.",
   "problems": "No problems."
+ },
+ {
+  "date": "2026-11-28",
+  "boat": "Vira",
+  "model": "Irwin Citation 34",
+  "water": "Galveston Bay, TX",
+  "frm": "Kemah",
+  "to": "Kemah",
+  "hours": 5.0,
+  "nm": 17.0,
+  "avg": 3.4,
+  "t24": 81.6,
+  "wind_min": 0.0,
+  "wind_max": 11.0,
+  "gust": 20.0,
+  "waves": "1",
+  "temp_f": 64,
+  "temp_c": 18,
+  "motor": 0.7,
+  "aboard": 3,
+  "role": "skipper",
+  "weather": "Light wind near Kemah, about 10AM then getting up to 20 kn gusts. overcast, little sun, flat water in the morning, then got to 15 steady and 20 gusts..",
+  "sail": "Morning sailing, started with light wind near Kemah, about 10AM, then calmed to zero, about an hour drifting, then had several hours of fun sailing at flat water. Nice relaxing, than fun sailing. Learned how to use Radar.",
+  "problems": "No problems."
  }
 ]
