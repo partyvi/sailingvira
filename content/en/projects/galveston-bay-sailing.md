@@ -234,4 +234,18 @@ Video: [Vira sailing in Galveston Bay](https://www.youtube.com/watch?v=m2_8Zj8KZ
 
 Video: [Broad reach in Galveston Bay](https://www.youtube.com/watch?v=zcDcRz_ePoo)
 
+## A gorgeous day, then a little fun
+
+The last weekend of November 2026: a gorgeous day of sailing, and everyone had fun! We started the morning with mirror-like water and a steady, light 4-knot breeze, just right for relaxing. By 3 PM the wind had picked up, with gusts to 20 knots and waves up to 1.5 feet, for a little fun. What a great day on the water!
+
+![Sailboat under a dark sky on Galveston Bay](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9JTAfkt4J3OdTY-wLlMUn7FcY7z5Ebpl8YcFu7nNaJcYfIR4sw9JiY7l9-OiTZLNrJFq1u2ouX2OtnPqrzzoMrRVU6o8ckifzMeaLuUKwmqCyp5bpLIIPBMJZk-4Q3uSwhOc0aPKSmClxafzJGog9XnWLnYc3IqmBMir-Ne_rIAmrYOONy0ddF9RjK2r/s1600/IMG_3050.HEIC)
+![Sailboat on calm grey water](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEamhvjQreyyK0PfEk0DrBdmAb0R3glCBVvR1NXFu9_dpKiDPdLk83PdLoH8AUN9VlbVW6NNGcgbSkMaDekcPW7nk6_yF8BWtm7mpVKt5ezWwMQm4nQdT9iJiouug1C-0DE7Y-aX7ZyodVODjZWIYrJ0iQvz0Cxb4negdhJVMojUsrjoe1ugjOUSnsOFk7/s1600/IMG_3052.HEIC)
+![Open bay with a ship on the horizon](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGIqiLg6B2I4GCYRPlBBEx4vqswKgytj7FlJSMG9hheLqcRGCmxhRkYdLGzaQDQ5f_aOqnB_ygDnORVMVQAOAAycwKv6CWZCHGV7Jkkr-OgCcV-8QnjQZ1BWnP1g9ZkzYK9ZSPVicefscRGm8nNaF8hlwvFh-7_qknIsNP9Zim8YK9aXu2EJkiNOD6Pgn6/s1600/IMG_2717.HEIC)
+![Mainsail with the VIRA name, flying nicely](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIfZumLt3Iqm7yNiEUSy9kLX_7ca3FuxtJUL6L4eE_KEvKrcdjlhyphenhyphenWY1pGabpbpAxAH9HVm6H7eqSF7TKvfDoTPQtGcDmigUI17Wd0HYEQG2szmwxrYx4yVyqIaCYjZGVAu21YY32mHp_Oc41S9fc6U1dWbuDsq9frJfyGKWDuHrggooJdcBRCObjlUjFd/s1600/IMG_3053.HEIC)
+![Old oil rig in the middle of Galveston Bay](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPyP4TH1FNDUJqNLJZt2Y3Ci-irGWnzY2HvpByvGMfYrCcJwykMRLHVRgU8wdxj_yjjYA3VdS2c33xyTKB2CcMPXOcSMjJyD2J6WFNaA5BqCb02VaffTHqwUsWcwgEo_VzWHl_Mqcp6fMS0h9-XaDwun84PdrocwKYL3xFT1itIIRgAujrNY8TTSLD_xC5/s1600/IMG_2714.HEIC)
+![View astern over the pushpit](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAxfBNIQQ1qs7zQQN4UDtH1gXkFys_Uitv76t3DhNojZWCzNI-qLVdh6QqhTyZRcwK00S3-uXcCkkk2yAI1tE-se86bpvGT2FUjhwz3rhpAXPkfNJNS4BkvJop-HCYCZa7ZVJmptvllel9nX0CCzxciDttM5ZEiS8XK1eoGtWjujPaujk5IG6x7W9oUjmw/s1600/IMG_2712.HEIC)
+![Grey clouds over the bay and the shore](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjA6UH8cPwhDUUEwZWKfB5QECqgsIEM_rfp3UnDhKnd7VgEt9NaZd6GMrnCNIWSlIk7IcOtFJ1KpQp23tIO5vm6B61TMhzGLzjmhjYW96kEuNlyJnF3aO0HNg31-YZB1NQQAT4Ltgh2vnOAho6-Uul5WUOw78BGhGH6-QA586DrTMLdrCKYS6ply3YaBeem/s1600/IMG_2705.HEIC)
+
+Diary: [30 Nov 2026](https://irwin34.blogspot.com/2026/11/irwin-citation-boat-tour-after-rebuild.html)
+
 And that's where the log stands for now. To be continued, on the water.

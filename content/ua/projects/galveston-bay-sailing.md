@@ -234,4 +234,18 @@ Video: [Віра під вітрилами в Ґалвестон-Бей](https:/
 
 Video: [Бакштаг у Ґалвестон-Бей](https://www.youtube.com/watch?v=zcDcRz_ePoo)
 
+## Чудовий день, а потім трохи драйву
+
+Останні вихідні листопада 2026-го: чудовий день під вітрилами, і всім було весело! Вранці вода була як дзеркало, а легкий рівний вітерець 4 вузли — саме для відпочинку. До третьої дня вітер посилився, пориви до 20 вузлів і хвилі до 1,5 фута — трохи драйву. Який гарний день на воді!
+
+![Яхта під темним небом у Ґалвестон-Бей](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9JTAfkt4J3OdTY-wLlMUn7FcY7z5Ebpl8YcFu7nNaJcYfIR4sw9JiY7l9-OiTZLNrJFq1u2ouX2OtnPqrzzoMrRVU6o8ckifzMeaLuUKwmqCyp5bpLIIPBMJZk-4Q3uSwhOc0aPKSmClxafzJGog9XnWLnYc3IqmBMir-Ne_rIAmrYOONy0ddF9RjK2r/s1600/IMG_3050.HEIC)
+![Яхта на спокійній сірій воді](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEamhvjQreyyK0PfEk0DrBdmAb0R3glCBVvR1NXFu9_dpKiDPdLk83PdLoH8AUN9VlbVW6NNGcgbSkMaDekcPW7nk6_yF8BWtm7mpVKt5ezWwMQm4nQdT9iJiouug1C-0DE7Y-aX7ZyodVODjZWIYrJ0iQvz0Cxb4negdhJVMojUsrjoe1ugjOUSnsOFk7/s1600/IMG_3052.HEIC)
+![Відкрита затока, на горизонті судно](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGIqiLg6B2I4GCYRPlBBEx4vqswKgytj7FlJSMG9hheLqcRGCmxhRkYdLGzaQDQ5f_aOqnB_ygDnORVMVQAOAAycwKv6CWZCHGV7Jkkr-OgCcV-8QnjQZ1BWnP1g9ZkzYK9ZSPVicefscRGm8nNaF8hlwvFh-7_qknIsNP9Zim8YK9aXu2EJkiNOD6Pgn6/s1600/IMG_2717.HEIC)
+![Грот із написом VIRA гарно стоїть](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIfZumLt3Iqm7yNiEUSy9kLX_7ca3FuxtJUL6L4eE_KEvKrcdjlhyphenhyphenWY1pGabpbpAxAH9HVm6H7eqSF7TKvfDoTPQtGcDmigUI17Wd0HYEQG2szmwxrYx4yVyqIaCYjZGVAu21YY32mHp_Oc41S9fc6U1dWbuDsq9frJfyGKWDuHrggooJdcBRCObjlUjFd/s1600/IMG_3053.HEIC)
+![Стара нафтова вишка посеред Ґалвестон-Бей](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPyP4TH1FNDUJqNLJZt2Y3Ci-irGWnzY2HvpByvGMfYrCcJwykMRLHVRgU8wdxj_yjjYA3VdS2c33xyTKB2CcMPXOcSMjJyD2J6WFNaA5BqCb02VaffTHqwUsWcwgEo_VzWHl_Mqcp6fMS0h9-XaDwun84PdrocwKYL3xFT1itIIRgAujrNY8TTSLD_xC5/s1600/IMG_2714.HEIC)
+![Погляд у корму через кормовий релінг](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAxfBNIQQ1qs7zQQN4UDtH1gXkFys_Uitv76t3DhNojZWCzNI-qLVdh6QqhTyZRcwK00S3-uXcCkkk2yAI1tE-se86bpvGT2FUjhwz3rhpAXPkfNJNS4BkvJop-HCYCZa7ZVJmptvllel9nX0CCzxciDttM5ZEiS8XK1eoGtWjujPaujk5IG6x7W9oUjmw/s1600/IMG_2712.HEIC)
+![Сірі хмари над затокою й берегом](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjA6UH8cPwhDUUEwZWKfB5QECqgsIEM_rfp3UnDhKnd7VgEt9NaZd6GMrnCNIWSlIk7IcOtFJ1KpQp23tIO5vm6B61TMhzGLzjmhjYW96kEuNlyJnF3aO0HNg31-YZB1NQQAT4Ltgh2vnOAho6-Uul5WUOw78BGhGH6-QA586DrTMLdrCKYS6ply3YaBeem/s1600/IMG_2705.HEIC)
+
+Diary: [30 Nov 2026](https://irwin34.blogspot.com/2026/11/irwin-citation-boat-tour-after-rebuild.html)
+
 На цьому журнал поки що зупиняється. Далі буде — на воді.
