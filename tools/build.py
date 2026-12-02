@@ -140,7 +140,7 @@ def parse_body(body):
             if not (t and "cards" in t[-1]):
                 t.append({"cards": []})
             t[-1]["cards"].append((m.group(1), m.group(2), inline(m.group(3) or ""))); continue
-        if ln in ("[videos]", "[contact form]"):
+        if ln in ("[videos]", "[contact form]", "[photo upload]"):
             flush(); target().append({"special": ln.strip("[]")}); continue
         m = ITEM.match(ln)
         if m:
@@ -430,6 +430,16 @@ FORM_UI = {"en": {"name": "Your name", "email": "Your email (so I can answer)", 
                   "off": "Форма зв'язку скоро запрацює. А поки залиште коментар під будь-яким записом щоденника."}}
 
 
+PHOTO_UI = {"en": {"pick": "Choose photos or videos", "name": "Your name", "email": "Your email (optional, so I can thank you)",
+                    "note": "Where and when? Which boat is yours? (optional)", "send": "Upload", "sending": "Uploading {i} of {n}…",
+                    "ok": "Thank you! {n} file(s) received. You made my day!", "err": "Sorry, the upload failed", "big": "is over 30 MB, please email it instead",
+                    "none": "Choose at least one photo or video.", "off": "Uploads open soon. Until then, please email the photos."},
+            "ua": {"pick": "Виберіть фото або відео", "name": "Ваше ім'я", "email": "Ваш email (необов'язково, щоб я міг подякувати)",
+                    "note": "Де і коли? Яка яхта ваша? (необов'язково)", "send": "Завантажити", "sending": "Завантажую {i} з {n}…",
+                    "ok": "Дякую! Отримано файлів: {n}. Ви зробили мій день!", "err": "Вибачте, завантаження не вдалося", "big": "більший за 30 МБ, надішліть його, будь ласка, поштою",
+                    "none": "Виберіть хоча б одне фото чи відео.", "off": "Завантаження скоро запрацює. А поки надсилайте фото поштою."}}
+
+
 def special_html(kind, lang):
     if kind == "videos":
         yt = esc(site.get("youtube_url", ""))
@@ -445,6 +455,31 @@ def special_html(kind, lang):
             f'<span class="ph" style="background-image:url(\'https://i.ytimg.com/vi/{esc(v["id"])}/hqdefault.jpg\')"><b>▶</b></span>'
             f'<span class="tx"><h3>{esc(v["title"])}</h3><span class="mono">{fmt(v.get("filmed") or v["date"], lang)}</span></span></a>'
             for v in VIDEOS) + f'</div><p><a class="dl" href="{yt}" target="_blank" rel="noopener">YouTube @sailingvira ↗</a></p>'
+    if kind == "photo upload":
+        f, action = PHOTO_UI[lang], site.get("photo_upload", "")
+        if not action:
+            return f'<p class="pending">{f["off"]}</p>'
+        msgs = json.dumps(f, ensure_ascii=False)
+        return (f'<form class="cform" id="pform" action="{esc(action)}">'
+                f'<input name="website" style="display:none" tabindex="-1" autocomplete="off">'
+                f'<label for="pf-files">{f["pick"]}</label><input id="pf-files" type="file" accept="image/*,video/*" multiple required>'
+                f'<label for="pf-name">{f["name"]}</label><input id="pf-name" name="name" autocomplete="name">'
+                f'<label for="pf-email">{f["email"]}</label><input id="pf-email" name="email" type="email" autocomplete="email">'
+                f'<label for="pf-note">{f["note"]}</label><textarea id="pf-note" name="note" rows="3"></textarea>'
+                f'<button type="submit">{f["send"]}</button><p class="cf-status" id="pf-status" role="status" hidden></p></form>'
+                "<script>(function(){var M=" + msgs + ",fm=document.getElementById('pform'),st=document.getElementById('pf-status'),"
+                "bt=fm.querySelector('button'),fi=document.getElementById('pf-files');"
+                "function say(t,c){st.textContent=t;st.className='cf-status '+(c||'');st.hidden=false}"
+                "function b64(f){return new Promise(function(ok,no){var r=new FileReader();r.onload=function(){ok(String(r.result).split(',')[1])};r.onerror=no;r.readAsDataURL(f)})}"
+                "fm.addEventListener('submit',async function(e){e.preventDefault();var fs=[].slice.call(fi.files);"
+                "if(!fs.length){say(M.none,'bad');return}"
+                "var big=fs.filter(function(f){return f.size>30*1024*1024});if(big.length){say(big[0].name+' '+M.big,'bad');return}"
+                "bt.disabled=true;var n=fs.length;"
+                "try{for(var i=0;i<n;i++){say(M.sending.replace('{i}',i+1).replace('{n}',n));"
+                "var d={name:fm.name.value,email:fm.email.value,note:fm.note.value,website:fm.website.value,filename:fs[i].name,mime:fs[i].type||'image/jpeg',data:await b64(fs[i])};"
+                "var r=await fetch(fm.action,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)});"
+                "var j=await r.json();if(!j.ok)throw new Error(j.error||'HTTP '+r.status)}"
+                "say(M.ok.replace('{n}',n),'ok');fm.reset()}catch(x){say(M.err+' ('+x.message+').','bad')}bt.disabled=false})})();</script>")
     if kind == "contact form":
         f, action, key = FORM_UI[lang], site.get("contact_form", ""), site.get("contact_key", "")
         if not action:

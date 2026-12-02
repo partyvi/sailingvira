@@ -17,6 +17,9 @@ youtube_channel_id: UC5nlckZF-OqIv8O35Z_qRgg   # used for the video player when 
 coffee_url: "https://buymeacoffee.com/partyviq"  # Buy Me a Coffee: box at the end of English stories, and /coffee/
 contact_form: "https://api.web3forms.com/submit"
 contact_key: "b0442e87-70b4-4122-b632-31bca1d3d31b"
+# Photo upload on sailingvira.com/p/: the Web app URL (…/exec) of tools/apps-script/photo_upload.gs, deployed in
+# Viktor's Google account. Files go to the Drive folder "Vira photos from visitors". Empty = email only.
+photo_upload: ""
 # Banner photos: Home (16:7) and all other pages (5:1). A path in the site or a full photo URL.
 banner_home: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg3FHKSCbbyuJHAlMvKeCvQuB2uz2e8Uem06TeCNCTx2D1m-q9a6IHsW8WwaXznm5wKIfQZL1zo66EnRj1_WAIs_tx4Ii2aPqkxFM79fudD_VCBisSB5hmsXx8Jqn-H7CQsgKCvAOjjuQLO_Dk7_2Z1d_io7mUOwGTxI7KRtNHwdcUS_QP_qAvFn81udwU/s1800-rw/sv-banner-home.jpg
 banner_strip: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUGenV-f-ZEELmyQnJHFf-J3mFbAH7mYb75Jc6oAkIoS-4VGQJXw5De1aM7yn5F9syd8AF9abKltpFgY8_8P7WhhJxwM96qr96nYAelEONdvzuJnf6KAQEOp0Opx6EKzKz6mFN2OXGNaswNBT-ZFBWi5mJta-xYUhoaIjaS8ZrnJYF3UVaHxYMW-LU3V76/s1800-rw/sv-banner-strip.jpg
