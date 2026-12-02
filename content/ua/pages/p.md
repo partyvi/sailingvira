@@ -3,6 +3,7 @@ id: p
 title: "Фото «Віри»"
 search_title: "Бачили яхту «Віра» в Ґалвестон-Бей? Надішліть фото"
 slug: p/
+hidden: true  # direct link / QR code only: noindex, not in the sitemap or site search
 eyebrow: "Irwin Citation 34 · Кема, Ґалвестон-Бей"
 description: "Сфотографували чи зняли яхту «Віра» під вітрилами? Буду радий копії. Надішліть або завантажте тут."
 ---
