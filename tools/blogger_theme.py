@@ -184,8 +184,9 @@ JS = """
       loadComments(id);
     });
   }
+  function fp(parts) { return [""].concat(["feeds"], parts).join("/"); }  // feed paths built from parts, so crawlers find no fake links
   function loadComments(id) {
-    fetch("/feeds/" + id + "/comments/default?alt=json&max-results=200").then(function (r) { return r.json(); }).then(function (d) {
+    fetch(fp([id, "comments", "default"]) + "?alt=json&max-results=200").then(function (r) { return r.json(); }).then(function (d) {
       var e = (d.feed.entry || []).slice().reverse(), box = document.getElementById("sv-comments");
       if (!box) return;
       box.innerHTML = e.map(function (c) {
@@ -212,7 +213,7 @@ JS = """
   function post(kind) {
     mode = "post"; render();
     var want = location.pathname;
-    each("/feeds/" + kind + "/default", function (e) {
+    each(fp([kind, "default"]), function (e) {
       for (var i = 0; i < e.length; i++) {
         var u = alt(e[i]); if (u && u.replace(/^https?:\\/\\/[^/]+/, "") === want) { cur = e[i]; return false; }
       }
@@ -224,12 +225,12 @@ JS = """
   // The Blogger widget shows posts when it works; otherwise the page builds itself from the blog's own feed.
   var widgetPosts = document.querySelector("#main .post");
   var p = location.pathname, m;
-  if (p === "/" || p === "") list("/feeds/posts/summary");
+  if (p === "/" || p === "") list(fp(["posts", "summary"]));
   else if (!widgetPosts) {
     if (/^\\/\\d{4}\\/\\d{2}\\/.+\\.html$/.test(p)) post("posts");
     else if (/^\\/p\\/.+\\.html$/.test(p)) post("pages");
-    else if ((m = p.match(/^\\/search\\/label\\/(.+)$/))) { labelName = decodeURIComponent(m[1]); list(["", "feeds", "posts", "summary", "-", encodeURIComponent(labelName)].join("/")); }
-    else list("/feeds/posts/summary");
+    else if ((m = p.match(/^\\/search\\/label\\/(.+)$/))) { labelName = decodeURIComponent(m[1]); list(fp(["posts", "summary", "-", encodeURIComponent(labelName)])); }
+    else list(fp(["posts", "summary"]));
   }
 })();
 """
