@@ -735,7 +735,9 @@ def page(slug, lang, title, desc, body, image="", lightbox=False, tab=None, home
     alts = "".join(f'<link rel="alternate" hreflang="{HTML_LANG[l]}" href="{BASE}/{url_of(l)}{slug}">' for l in LANGS)
     alts += f'<link rel="alternate" hreflang="x-default" href="{BASE}/{slug}">'
     robots = '<meta name="robots" content="noindex, nofollow">' if site.get("noindex") else ""
-    if noindex and not robots:
+    if noindex == "hidden" and not robots:  # direct-link pages (e.g. /p/ for the QR code): no search engines at all
+        robots = '<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">'
+    elif noindex and not robots:
         robots = '<meta name="robots" content="noindex">'
     lang_links = "".join(
         f'<a href="{rel + url_of(l) + slug or "./"}" hreflang="{HTML_LANG[l]}"{" aria-current=page" if l == lang else ""}>{ {"en": "EN", "ua": "УКР"}[l]}</a>'
@@ -997,13 +999,13 @@ for lang in LANGS:
         if m.get("updated"):  # e.g. the Upgrades log, kept in step with the blog page
             body.append(f'<p class="updated mono">{UPDATED[lang]}: {fmt_full(str(m["updated"]), lang)}</p>')
         side = f'<aside class="toc">{"".join(toc)}</aside>' if len(toc) > 2 else ""
-        if slug != "contact/":
+        if slug != "contact/" and not m.get("hidden"):
             SEARCH[lang].append({"p": title, "c": "", "u": f"{url_of(lang)}{slug}", "t": plain(pg["intro"])})
             for ci, c in enumerate(pg["chapters"]):
                 SEARCH[lang].append({"p": title, "c": c["h"], "u": f"{url_of(lang)}{slug}#c{ci + 1}", "t": plain(c["blocks"])})
         page(slug, lang, search_title(m, title), blurb,
              head + f'<div class="layout{"" if side else " one"}"><div class="story">' + "\n".join(body) + f"</div>{side}</div>",
-             m.get("cover", ""), lightbox=True, tab=m.get("tab"))
+             m.get("cover", ""), lightbox=True, tab=m.get("tab"), noindex="hidden" if m.get("hidden") else False)
 
     # -- simple pages (being built) for tabs without a content page
     have = {PG["en"][g]["meta"].get("slug") for g in PG["en"]}
@@ -1120,7 +1122,7 @@ for lang in LANGS:
 page("", "en", f"{UI['en']['notfound']} · {site['name']}", UI["en"]["notfound_text"],
      f'<header class="phead"><h1>{UI["en"]["notfound"]}</h1><p><a href="{BASE}/projects/">{UI["en"]["notfound_text"]}</a></p></header>',
      path="404.html")
-slugs = [""] + [s for k, s, _ in TABS if s] + [f"{pid}/" for pid in order] + [g["meta"]["slug"] for g in PG["en"].values()]
+slugs = [""] + [s for k, s, _ in TABS if s] + [f"{pid}/" for pid in order] + [g["meta"]["slug"] for g in PG["en"].values() if not g["meta"].get("hidden")]
 urls = [url_of(l) + s for l in LANGS for s in dict.fromkeys(slugs)]
 open(f"{OUT}/sitemap.xml", "w").write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

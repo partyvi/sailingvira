@@ -98,6 +98,9 @@ Later: scheduled updates, auto-publish, diary moves into the site.
   the browser (noindex, not in the sitemap); a magnifier icon in the header links to it.
 - Videos in stories: Viktor's own YouTube videos from his diary posts sit after the matching diary day as `Video:` lines (Nov 2026: 28 videos; the interior tour sits on The Boat page).
   Videos by other people that he linked as inspiration are not embedded.
+- `sailingvira.com/p/` (Dec 2026): QR-code page asking for photos of Vira under sail (email + upload form to Viktor's Drive via
+  `tools/apps-script/photo_upload.gs`; on when `photo_upload` in site.yml has the web app URL). Front matter `hidden: true`: direct
+  link only (noindex, nofollow, noarchive, nosnippet, noimageindex), not in the sitemap or site search, not linked from any page.
 - `tools/build.py`: builds the static site into `site/` (`pip install -r requirements.txt`):
   `/<id>/` and `/ua/<id>/` pages, home pages, sitemap.xml, robots.txt, 404.html. A project without a
   Ukrainian file shows the English text with a note. Styles and the photo viewer are in `tools/assets/`.

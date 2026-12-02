@@ -3,6 +3,7 @@ id: p
 title: "Photos of Vira"
 search_title: "Seen the sailboat Vira on Galveston Bay? Send me a photo"
 slug: p/
+hidden: true  # direct link / QR code only: noindex, not in the sitemap or site search
 eyebrow: "Irwin Citation 34 · Kemah, Galveston Bay"
 description: "Took a photo or video of the sailboat Vira under sail? I'd love a copy. Send it or upload it here."
 ---
